@@ -15,7 +15,7 @@ The parameters are randomly chosen from the triangular distribution whose minimu
 ## Requirement to run the model
 Python3 with modules of numpy, pandas, and matplotlib
 
-## Input
+## Input data
 ### Covid-19 confirmed cases, recovered cases, and deaths
 * time_series_covid19_XXX_global_iso3_regions.csv (available at https://data.humdata.org/dataset/novel-coronavirus-2019-ncov-cases)
 ### Population and the other metadata
@@ -23,5 +23,5 @@ Python3 with modules of numpy, pandas, and matplotlib
 ### Longitude and latitude (used for plotting figures)
 * countries_codes_and_coordinates.csv (available at https://gist.github.com/tadast/8827699)
 
-## Output
-* timeseries of S,E,I,R,D,N,lambda,delta in csv and npy format will be output at the specified directory
+## Output data
+Timeseries of S,E,I,R,D,N,lambda,delta in csv and npy format will be output at the specified directory
