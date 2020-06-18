@@ -11,13 +11,5 @@ Python3 with modules of numpy, pandas, and matplotlib
 ### Longitude and latitude (used for plotting figures)
 * countries_codes_and_coordinates.csv (available at https://gist.github.com/tadast/8827699)
 
-## How to install SEIRD-DA
-`mkdir ${modeltop}`
-`cd ${modeltop}`
-`git clone https://github.com/ats-okazaki/SEIRD-DA.git`
-`cd src`
-`vi drive_SEIRD_EnKF_v2.py`
-`python3 drive_SEIRD_EnKF_v2.py`
-
 ## Output
 * timeseries of S,E,I,R,D,N,lambda,delta in csv and npy format will be output at the specified directory
